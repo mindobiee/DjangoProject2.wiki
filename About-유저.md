@@ -29,14 +29,14 @@
   - 본인 프로필 -> 팔로잉 1 증가
  
 
-Project 구조 
--	Django MVT
--	Member app 
+# Project 구조 
+- Django MVT
+- Member app 
  
-1.	Model – User
+1. Model – User
  
 
-2.	URls
+2. URls
  
 
 
